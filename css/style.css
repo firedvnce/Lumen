@@ -10,6 +10,7 @@
     --backround-color: #fff5f0;
     --second-color: #FF7931;
     --backround-color-card: #ffff;
+    --active-color: #DD4D00;
 }
 .header{
     box-shadow: 0 4px 12px rgba(69, 29, 0, 0.15);
@@ -80,8 +81,15 @@ ul{
     background-color: var(--backround-color-card);
     padding: 20px;
     width: 290px;
-    height: 527px;
-    
+}
+.card__btn{
+    color: #fff5f0;
+    font-family: var(--main-font-family);
+    font-size: 24px;
+    background-color: var(--second-color);
+    height: 52px;
+    border-style: none;
+    border-radius: 4px;
 }
 .card__img{
     width: 250px;
@@ -90,5 +98,31 @@ ul{
     object-fit: cover;
 }
 .card__title{
-flex-grow: 1;
+    flex-grow: 1;
+    font-family: var(--main-font-family);
+    font-size: 24px;
+}
+.card__price{
+    font-family: var(--main-font-family);
+    font-size: 24px;
+}
+.catalog__btn{
+    background-color: var(--second-color);
+    border-style: none;
+    height: 27px;
+    width: 14px;
+    justify-content: center;
+}
+.catalog__button{
+    display: flex;
+    background-color: var(--second-color);
+    max-width: 90px;
+    max-height: 52px;
+    flex-direction: row;
+    padding: 12px 38px;
+    border-radius: 4px;
+}
+
+.catalog__button:hover{
+    background-color: var(--active-color);
 }
