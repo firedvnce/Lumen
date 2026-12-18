@@ -252,7 +252,7 @@ ul{
 .banner__container{
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-end;
     gap: 40px;
     padding-top: 40px;
 }
@@ -294,7 +294,7 @@ ul{
 }
 .about__content{
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     gap: 32px;
     margin-bottom: 40px;
 }
@@ -306,7 +306,8 @@ ul{
     border-radius: 4px;
 }
 .about__text{
-    font-size: 24px;
+    font-size: 32px;
+
 
 }
 .about__list{
